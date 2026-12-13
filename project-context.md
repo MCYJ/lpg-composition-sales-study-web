@@ -17,3 +17,7 @@ All41 served files match local bytes. Actual Chrome18 pages at320/768px gave36 p
 
 ## 2026-10-29 native9 production and Store URL verification
 Public source e66a033602b9a26684b7bc13e516181b5a17d6e7 deployed with Pages main/docs and HTTPS enforced. All47 authenticated remote Git blobs matched the checkout and all41 production files matched source bytes. Actual production Chrome passed8 home/features/locale/320-768px combinations; expanding iPad images loaded all14 native captures. One production gallery screenshot was directly inspected. The first pending image-load observation was not treated as a completed check. App Store Connect now links this verified site in all8 existing marketing-URL fields: Japanese uses/ja/, the other7 use/en/. Independent readback preserved every other metadata field, image identity/order, price and existing build/review; no native upload or review submission occurred. The temporary marketing-field write scope is closed. This README/context follow-up changes no production docs file and does not represent release eligibility or policy approval.
+
+## 2026-12-14 KST 공개 앱 링크
+
+- ASC의 GLB3010 iOS 0.1.0 판매 가능 상태와 일본 App Store 앱 ID 6826655719를 확인해 일문·영문 안내 페이지의 출시 상태와 링크를 갱신했다. 기존 후보 기능의 시뮬레이터 이미지와 실기기 검증 범위를 유지했다.
